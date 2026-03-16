@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Challenges - Download</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #26de81;
+            --secondary: #007bff;
+            --bg: #050505;
+            --card-bg: #111;
+        }
+        
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: linear-gradient(to bottom, #742a5d, #9c137c);
+            color: white;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            text-align: center;
+            background-color: var(--bg);
+            padding: 80px 20px;
+        }
+        
+        .logo-area {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .app-icon {
+            width: 120px;
+            height: 120px;
+            border-radius: 24px;
+            box-shadow: 0 0 30px rgba(38, 222, 129, 0.4);
+        }
+
+        .header-text {
+            text-align: left;
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin: 0;
+            background: linear-gradient(to right, #26de81, #00aaff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+        }
+
+        .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 18px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        }
+
+        .btn-download {
+            background-color: var(--primary);
+            color: #050505;
+        }
+
+        .btn-download:hover {
+            transform: translateY(-3px);
+            filter: brightness(1.1);
+            box-shadow: 0 6px 20px rgba(38, 222, 129, 0.4);
+        }
+
+        .screenshots-container {
+            padding: 40px 0;
+            text-align: center;
+        }
+
+        .screenshots {
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+            padding: 20px 10px;
+            justify-content: flex-start; 
+            scroll-behavior: smooth;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        @media (min-width: 1024px) {
+            .screenshots {
+                justify-content: center;
+                overflow-x: hidden;
+            }
+        }
+
+        .screenshots img {
+            height: 500px;
+            border-radius: 20px;
+            border: 3px solid #222;
+            transition: transform 0.3s ease;
+        }
+
+        .screenshots img:hover {
+            transform: scale(1.02);
+            border-color: var(--primary);
+        }
+
+        .description {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 20px;
+            margin: 40px 0;
+            border: 1px solid #222;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .feature-card {
+            background: #000;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid #1a1a1a;
+            transition: border 0.3s ease;
+        }
+
+        .feature-card:hover {
+            border-color: var(--secondary);
+        }
+
+        .feature-card i {
+            font-size: 40px;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+
+        .feature-card h3 {
+            margin: 10px 0;
+            color: var(--primary);
+        }
+
+        footer {
+            text-align: center;
+            padding: 60px 20px;
+            color: #221f1f;
+            border-top: 1px solid #111;
+            background: #ab649a;
+        }
+
+        footer p{
+            font-size: 1.3rem;
+        }
+
+        @media (max-width: 850px) {
+            .screenshots img {
+                height: 400px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            header { padding: 40px 20px; }
+            .logo-area { flex-direction: column; text-align: center; }
+            .header-text { text-align: center; }
+            h1 { font-size: 2.2rem; }
+            .app-icon { width: 100px; height: 100px; }
+            .screenshots img { height: 350px; }
+            .btn { width: 100%; justify-content: center; }
+            .description { padding: 25px; }
+        }
+
+        .screenshots::-webkit-scrollbar { height: 8px; }
+        .screenshots::-webkit-scrollbar-track { background: #050505; }
+        .screenshots::-webkit-scrollbar-thumb { background: #333; border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo-area">
+                <img src="icon.png" alt="Logo Football Challenges" class="app-icon">
+                <div class="header-text">
+                    <h1>Football Challenges</h1>
+                    <p style="color: #aaa; margin: 5px 0; font-size: 1.1rem;">Version 1.0.0 • Android Stable</p>
+                </div>
+            </div>
+
+            <div class="btn-group">
+                <a href="ali-abid-football-challenges.apk" class="btn btn-download" download>
+                    <i class="fas fa-download"></i> DOWNLOAD APP (ANDROID)
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="screenshots-container">
+            <div class="screenshots">
+                <img src="screen1.png" alt="Register Screen">
+                <img src="screen2.png" alt="Main Menu">
+                <img src="screen3.png" alt="Trophies Challenge">
+            </div>
+        </div>
+
+        <section class="description">
+            <div style="text-align: center; margin-bottom: 30px;">
+                <h2 style="color: var(--primary); font-size: 2rem;">
+                    <i class="fas fa-star"></i> Become a Legend
+                </h2>
+                <p style="max-width: 700px; margin: 0 auto; font-size: 1.1rem; color: #ccc;">
+                    Take on the ultimate football challenges. Test your expertise, leverage stats from the world's best players, and climb to the top of the global leaderboards!
+                </p>
+            </div>
+            
+            <div class="grid">
+                <div class="feature-card">
+                    <i class="fas fa-bolt"></i>
+                    <h3>100k Goals</h3>
+                    <p>Accumulate goals from the world's top strikers to reach the legendary milestone.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-magic"></i>
+                    <h3>10k Assists</h3>
+                    <p>Show off your vision. Select the most prolific playmakers for decisive assists.</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-trophy"></i>
+                    <h3>1k Trophies</h3>
+                    <p>Manage the biggest clubs. Collect both domestic and international titles.</p>
+                </div>
+            </div>
+        </section>
+
+        <section style="text-align: center; color: #888; background: #0a0a0a; padding: 30px; border-radius: 15px; margin-bottom: 40px;">
+            <p style="margin: 0;">
+                <i class="fas fa-shield-alt" style="color: var(--secondary);"></i> 
+                <b>Security:</b> This application is verified malware-free. Android may show an "Unknown Source" alert because the app is not hosted on the Play Store. Click <b>"Install anyway"</b> to start playing.
+            </p>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Football Challenges Dev. Made with <i class="fas fa-heart" style="color: #ff4757;"></i> for Football Fans.</p>
+    </footer>
+
+</body>
+</html>
